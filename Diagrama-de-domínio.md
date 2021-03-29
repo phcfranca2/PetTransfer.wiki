@@ -1,3 +1,5 @@
 Link para o aplicativo utilizado: https://lucid.app/lucidchart/94dd49b9-e90a-4101-b3a2-ff0ff2697cd1/edit?page=0_0#
 
 Link para o drive: https://drive.google.com/file/d/1nqG9UrREK5bzrB31CgnjgLngnCNbC4q7/view?usp=sharing
+
+O diagrama demonstra o fluxo de processo de um atendimento realizado pelos nossos serviços, no caso, o cliente deve realizar um cadastro com suas informações e com os dados de seu(s) pet(s), após finalizar o cadastro, o cliente deve dar inicio ao pedido, realizando a solicitação do serviço, que será direcionada por nós da Pet Transfer para a nossa transportadora que receberá esta solicitação e realizará a verificação da disponibilidade, para poder acionar um cooperativo e realizar o transporte do pet até o petshop escolhido pelo cliente, após o termino do serviço do petshop, a nossa transportadora será acionada novamente para efetuar a devolução do pet ao lugar escolhido pelo cliente. Algumas coisas que podem interromper este fluxo, sendo elas: a falta de vagas na transportadora e a inserção de informações incorretas pelo cliente. 
